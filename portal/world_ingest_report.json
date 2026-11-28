@@ -1,24 +1,24 @@
 {
-  "written_at": "2026-11-27T16:05:13Z",
-  "snapshot": "2026-11-28",
-  "since_day": "2026-10-29",
+  "written_at": "2026-11-28T16:05:15Z",
+  "snapshot": "2026-11-29",
+  "since_day": "2026-10-30",
   "increment": {
-    "scanned": 1485,
+    "scanned": 1486,
     "fde_hits": 12,
-    "already_in_db": 11,
-    "stale": 19,
-    "added_axis": 12,
+    "already_in_db": 13,
+    "stale": 18,
+    "added_axis": 11,
     "collected": 0,
     "review": 0
   },
-  "n_events": 752,
-  "n_axis": 373,
+  "n_events": 753,
+  "n_axis": 374,
   "n_review": 14,
-  "new_axis_this_run": 12,
+  "new_axis_this_run": 11,
   "by_lane_axis": {
     "company": 12,
     "deploy": 126,
-    "method": 215,
+    "method": 216,
     "people": 20
   },
   "n_links": 305,
@@ -65,7 +65,7 @@
         {
           "id": "fdepod",
           "status": "ok",
-          "items": 10,
+          "items": 11,
           "fde": 5,
           "added": 0,
           "already": 3,
@@ -108,7 +108,7 @@
       "boards": 11,
       "jobs": 227,
       "added": 10,
-      "fresh": 2,
+      "fresh": 0,
       "details": [
         {
           "id": "palantir-lever",
@@ -259,13 +259,19 @@
   },
   "peek": {
     "indexes": 12,
-    "candidates": 26,
-    "added": 0,
+    "candidates": 27,
+    "added": 1,
     "review": 0,
     "details": [
       {
         "url": "https://www.databricks.com/forward-deployed-engineering",
         "skip": "no strong date"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/antigravity-swarms-orchestrator-fde-workflow",
+        "day": "2026-11-28",
+        "title": "Antigravity Swarm vs Orchestrator: Designin…",
+        "status": "axis"
       },
       {
         "url": "https://fdeinterviews.com/blog/anthropic-forward-deployed-engineer-interview-guide",
@@ -299,11 +305,6 @@
       },
       {
         "url": "https://fdeinterviews.com/blog/why-forward-deployed-engineering-answer",
-        "skip": "stale",
-        "day": "2026-06-21"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
         "skip": "stale",
         "day": "2026-06-21"
       }
