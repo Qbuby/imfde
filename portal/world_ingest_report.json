@@ -1,24 +1,24 @@
 {
-  "written_at": "2026-11-28T16:05:15Z",
-  "snapshot": "2026-11-29",
-  "since_day": "2026-10-30",
+  "written_at": "2026-11-30T04:16:47Z",
+  "snapshot": "2026-11-30",
+  "since_day": "2026-10-31",
   "increment": {
     "scanned": 1486,
     "fde_hits": 12,
     "already_in_db": 13,
-    "stale": 18,
-    "added_axis": 11,
+    "stale": 17,
+    "added_axis": 12,
     "collected": 0,
     "review": 0
   },
-  "n_events": 753,
-  "n_axis": 374,
+  "n_events": 755,
+  "n_axis": 376,
   "n_review": 14,
-  "new_axis_this_run": 11,
+  "new_axis_this_run": 12,
   "by_lane_axis": {
     "company": 12,
     "deploy": 126,
-    "method": 216,
+    "method": 218,
     "people": 20
   },
   "n_links": 305,
@@ -106,14 +106,14 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 227,
+      "jobs": 226,
       "added": 10,
       "fresh": 0,
       "details": [
         {
           "id": "palantir-lever",
           "status": "axis",
-          "n": 40
+          "n": 39
         },
         {
           "id": "anthropic-greenhouse",
@@ -259,8 +259,8 @@
   },
   "peek": {
     "indexes": 12,
-    "candidates": 27,
-    "added": 1,
+    "candidates": 28,
+    "added": 2,
     "review": 0,
     "details": [
       {
@@ -268,9 +268,15 @@
         "skip": "no strong date"
       },
       {
-        "url": "https://fdeinterviews.com/blog/antigravity-swarms-orchestrator-fde-workflow",
-        "day": "2026-11-28",
-        "title": "Antigravity Swarm vs Orchestrator: Designin…",
+        "url": "https://fdeinterviews.com/blog/aws-forward-deployed-engineering-competency",
+        "day": "2026-11-30",
+        "title": "AWS Forward Deployed Engineering Competency…",
+        "status": "axis"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/free-forward-deployed-engineer-courses-learning-path",
+        "day": "2026-11-30",
+        "title": "Free FDE Courses and Learning Path: Build a…",
         "status": "axis"
       },
       {
@@ -300,11 +306,6 @@
       },
       {
         "url": "https://fdeinterviews.com/blog/google-forward-deployed-engineer-interview-guide",
-        "skip": "stale",
-        "day": "2026-06-21"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/why-forward-deployed-engineering-answer",
         "skip": "stale",
         "day": "2026-06-21"
       }
