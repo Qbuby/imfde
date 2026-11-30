@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-11-30T04:16:47Z",
-  "snapshot": "2026-11-30",
-  "since_day": "2026-10-31",
+  "written_at": "2026-11-30T16:05:53Z",
+  "snapshot": "2026-12-01",
+  "since_day": "2026-11-01",
   "increment": {
     "scanned": 1486,
     "fde_hits": 12,
-    "already_in_db": 13,
-    "stale": 17,
-    "added_axis": 12,
+    "already_in_db": 11,
+    "stale": 19,
+    "added_axis": 11,
     "collected": 0,
     "review": 0
   },
-  "n_events": 755,
-  "n_axis": 376,
+  "n_events": 756,
+  "n_axis": 377,
   "n_review": 14,
-  "new_axis_this_run": 12,
+  "new_axis_this_run": 11,
   "by_lane_axis": {
     "company": 12,
     "deploy": 126,
-    "method": 218,
+    "method": 219,
     "people": 20
   },
-  "n_links": 305,
+  "n_links": 306,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 226,
+      "jobs": 225,
       "added": 10,
-      "fresh": 0,
+      "fresh": 1,
       "details": [
         {
           "id": "palantir-lever",
@@ -123,7 +123,7 @@
         {
           "id": "databricks-greenhouse",
           "status": "axis",
-          "n": 54
+          "n": 55
         },
         {
           "id": "scale-greenhouse",
@@ -138,7 +138,7 @@
         {
           "id": "openai-ashby",
           "status": "axis",
-          "n": 80
+          "n": 78
         },
         {
           "id": "cohere-ashby",
@@ -259,25 +259,13 @@
   },
   "peek": {
     "indexes": 12,
-    "candidates": 28,
-    "added": 2,
+    "candidates": 26,
+    "added": 0,
     "review": 0,
     "details": [
       {
         "url": "https://www.databricks.com/forward-deployed-engineering",
         "skip": "no strong date"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/aws-forward-deployed-engineering-competency",
-        "day": "2026-11-30",
-        "title": "AWS Forward Deployed Engineering Competency…",
-        "status": "axis"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/free-forward-deployed-engineer-courses-learning-path",
-        "day": "2026-11-30",
-        "title": "Free FDE Courses and Learning Path: Build a…",
-        "status": "axis"
       },
       {
         "url": "https://fdeinterviews.com/blog/anthropic-forward-deployed-engineer-interview-guide",
@@ -306,6 +294,16 @@
       },
       {
         "url": "https://fdeinterviews.com/blog/google-forward-deployed-engineer-interview-guide",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/why-forward-deployed-engineering-answer",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
         "skip": "stale",
         "day": "2026-06-21"
       }
