@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-01T16:08:01Z",
-  "snapshot": "2026-12-02",
-  "since_day": "2026-11-02",
+  "written_at": "2026-12-02T16:08:17Z",
+  "snapshot": "2026-12-03",
+  "since_day": "2026-11-03",
   "increment": {
-    "scanned": 1489,
+    "scanned": 1491,
     "fde_hits": 12,
-    "already_in_db": 9,
+    "already_in_db": 10,
     "stale": 19,
-    "added_axis": 11,
+    "added_axis": 12,
     "collected": 0,
     "review": 0
   },
-  "n_events": 758,
-  "n_axis": 379,
+  "n_events": 761,
+  "n_axis": 382,
   "n_review": 14,
-  "new_axis_this_run": 11,
+  "new_axis_this_run": 12,
   "by_lane_axis": {
     "company": 12,
     "deploy": 126,
-    "method": 221,
+    "method": 224,
     "people": 20
   },
-  "n_links": 308,
+  "n_links": 311,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -47,7 +47,7 @@
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1433,
+          "items": 1435,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 214,
+      "jobs": 216,
       "added": 9,
-      "fresh": 2,
+      "fresh": 3,
       "details": [
         {
           "id": "palantir-lever",
@@ -118,12 +118,12 @@
         {
           "id": "anthropic-greenhouse",
           "status": "axis",
-          "n": 13
+          "n": 14
         },
         {
           "id": "databricks-greenhouse",
           "status": "axis",
-          "n": 55
+          "n": 56
         },
         {
           "id": "scale-greenhouse",
@@ -137,12 +137,12 @@
         {
           "id": "openai-ashby",
           "status": "axis",
-          "n": 77
+          "n": 78
         },
         {
           "id": "cohere-ashby",
           "status": "axis",
-          "n": 9
+          "n": 8
         },
         {
           "id": "replit-ashby",
