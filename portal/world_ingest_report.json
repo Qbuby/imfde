@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-03T16:05:04Z",
-  "snapshot": "2026-12-04",
-  "since_day": "2026-11-04",
+  "written_at": "2026-12-04T16:06:38Z",
+  "snapshot": "2026-12-05",
+  "since_day": "2026-11-05",
   "increment": {
-    "scanned": 1498,
+    "scanned": 1500,
     "fde_hits": 12,
-    "already_in_db": 14,
-    "stale": 18,
-    "added_axis": 12,
+    "already_in_db": 15,
+    "stale": 17,
+    "added_axis": 13,
     "collected": 0,
     "review": 0
   },
-  "n_events": 764,
-  "n_axis": 385,
+  "n_events": 768,
+  "n_axis": 389,
   "n_review": 14,
-  "new_axis_this_run": 12,
+  "new_axis_this_run": 13,
   "by_lane_axis": {
     "company": 12,
-    "deploy": 127,
-    "method": 226,
+    "deploy": 129,
+    "method": 228,
     "people": 20
   },
-  "n_links": 313,
+  "n_links": 317,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -47,7 +47,7 @@
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1442,
+          "items": 1444,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -108,7 +108,7 @@
       "boards": 11,
       "jobs": 212,
       "added": 9,
-      "fresh": 1,
+      "fresh": 2,
       "details": [
         {
           "id": "palantir-lever",
@@ -168,8 +168,8 @@
   },
   "cs_hubs": {
     "hubs": 13,
-    "new_links": 17,
-    "added": 1,
+    "new_links": 18,
+    "added": 2,
     "no_date": 4,
     "details": [
       {
@@ -188,13 +188,13 @@
       },
       {
         "id": "glean-stories",
-        "new_links": 1,
-        "added": 1
+        "new_links": 0,
+        "added": 0
       },
       {
         "id": "sierra-customers",
-        "new_links": 4,
-        "added": 0
+        "new_links": 6,
+        "added": 2
       },
       {
         "id": "cresta-stories",
@@ -257,19 +257,13 @@
   },
   "peek": {
     "indexes": 12,
-    "candidates": 27,
-    "added": 1,
+    "candidates": 26,
+    "added": 0,
     "review": 0,
     "details": [
       {
         "url": "https://www.databricks.com/forward-deployed-engineering",
         "skip": "no strong date"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/free-computer-science-courses-engineering-reading-fde",
-        "day": "2026-12-03",
-        "title": "Free Computer Science Courses and Engineeri…",
-        "status": "axis"
       },
       {
         "url": "https://fdeinterviews.com/blog/anthropic-forward-deployed-engineer-interview-guide",
@@ -303,6 +297,11 @@
       },
       {
         "url": "https://fdeinterviews.com/blog/why-forward-deployed-engineering-answer",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
         "skip": "stale",
         "day": "2026-06-21"
       }
