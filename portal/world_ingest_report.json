@@ -1,20 +1,20 @@
 {
-  "written_at": "2026-12-04T16:06:38Z",
-  "snapshot": "2026-12-05",
-  "since_day": "2026-11-05",
+  "written_at": "2026-12-05T16:04:50Z",
+  "snapshot": "2026-12-06",
+  "since_day": "2026-11-06",
   "increment": {
-    "scanned": 1500,
+    "scanned": 1502,
     "fde_hits": 12,
-    "already_in_db": 15,
-    "stale": 17,
-    "added_axis": 13,
+    "already_in_db": 17,
+    "stale": 19,
+    "added_axis": 9,
     "collected": 0,
     "review": 0
   },
   "n_events": 768,
   "n_axis": 389,
   "n_review": 14,
-  "new_axis_this_run": 13,
+  "new_axis_this_run": 9,
   "by_lane_axis": {
     "company": 12,
     "deploy": 129,
@@ -47,7 +47,7 @@
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1444,
+          "items": 1446,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 212,
+      "jobs": 211,
       "added": 9,
-      "fresh": 2,
+      "fresh": 0,
       "details": [
         {
           "id": "palantir-lever",
@@ -128,7 +128,7 @@
         {
           "id": "scale-greenhouse",
           "status": "axis",
-          "n": 13
+          "n": 12
         },
         {
           "id": "xai-greenhouse",
@@ -168,8 +168,8 @@
   },
   "cs_hubs": {
     "hubs": 13,
-    "new_links": 18,
-    "added": 2,
+    "new_links": 16,
+    "added": 0,
     "no_date": 4,
     "details": [
       {
@@ -193,8 +193,8 @@
       },
       {
         "id": "sierra-customers",
-        "new_links": 6,
-        "added": 2
+        "new_links": 4,
+        "added": 0
       },
       {
         "id": "cresta-stories",
