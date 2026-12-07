@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-05T16:04:50Z",
-  "snapshot": "2026-12-06",
-  "since_day": "2026-11-06",
+  "written_at": "2026-12-07T16:05:24Z",
+  "snapshot": "2026-12-08",
+  "since_day": "2026-11-08",
   "increment": {
-    "scanned": 1502,
+    "scanned": 1504,
     "fde_hits": 12,
-    "already_in_db": 17,
+    "already_in_db": 16,
     "stale": 19,
-    "added_axis": 9,
+    "added_axis": 10,
     "collected": 0,
     "review": 0
   },
-  "n_events": 768,
-  "n_axis": 389,
+  "n_events": 769,
+  "n_axis": 390,
   "n_review": 14,
-  "new_axis_this_run": 9,
+  "new_axis_this_run": 10,
   "by_lane_axis": {
     "company": 12,
     "deploy": 129,
-    "method": 228,
+    "method": 229,
     "people": 20
   },
-  "n_links": 317,
+  "n_links": 318,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -47,7 +47,7 @@
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1446,
+          "items": 1447,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -65,7 +65,7 @@
         {
           "id": "fdepod",
           "status": "ok",
-          "items": 11,
+          "items": 12,
           "fde": 5,
           "added": 0,
           "already": 3,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 211,
+      "jobs": 209,
       "added": 9,
-      "fresh": 0,
+      "fresh": 1,
       "details": [
         {
           "id": "palantir-lever",
@@ -137,7 +137,7 @@
         {
           "id": "openai-ashby",
           "status": "axis",
-          "n": 80
+          "n": 79
         },
         {
           "id": "cohere-ashby",
@@ -147,7 +147,7 @@
         {
           "id": "replit-ashby",
           "status": "axis",
-          "n": 2
+          "n": 1
         },
         {
           "id": "perplexity-ashby",
