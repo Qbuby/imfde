@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-08T16:05:51Z",
-  "snapshot": "2026-12-09",
-  "since_day": "2026-11-09",
+  "written_at": "2026-12-09T16:04:02Z",
+  "snapshot": "2026-12-10",
+  "since_day": "2026-11-10",
   "increment": {
-    "scanned": 1505,
+    "scanned": 1507,
     "fde_hits": 12,
-    "already_in_db": 14,
-    "stale": 17,
+    "already_in_db": 13,
+    "stale": 19,
     "added_axis": 12,
     "collected": 0,
     "review": 0
   },
-  "n_events": 772,
-  "n_axis": 393,
+  "n_events": 775,
+  "n_axis": 396,
   "n_review": 14,
   "new_axis_this_run": 12,
   "by_lane_axis": {
     "company": 12,
     "deploy": 130,
-    "method": 231,
+    "method": 234,
     "people": 20
   },
-  "n_links": 320,
+  "n_links": 323,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -47,7 +47,7 @@
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1448,
+          "items": 1450,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 207,
+      "jobs": 201,
       "added": 9,
-      "fresh": 1,
+      "fresh": 3,
       "details": [
         {
           "id": "palantir-lever",
@@ -123,7 +123,7 @@
         {
           "id": "databricks-greenhouse",
           "status": "axis",
-          "n": 49
+          "n": 46
         },
         {
           "id": "scale-greenhouse",
@@ -137,7 +137,7 @@
         {
           "id": "openai-ashby",
           "status": "axis",
-          "n": 78
+          "n": 75
         },
         {
           "id": "cohere-ashby",
@@ -168,8 +168,8 @@
   },
   "cs_hubs": {
     "hubs": 13,
-    "new_links": 17,
-    "added": 1,
+    "new_links": 16,
+    "added": 0,
     "no_date": 4,
     "details": [
       {
@@ -193,8 +193,8 @@
       },
       {
         "id": "sierra-customers",
-        "new_links": 5,
-        "added": 1
+        "new_links": 4,
+        "added": 0
       },
       {
         "id": "cresta-stories",
@@ -257,19 +257,13 @@
   },
   "peek": {
     "indexes": 12,
-    "candidates": 27,
-    "added": 1,
+    "candidates": 26,
+    "added": 0,
     "review": 0,
     "details": [
       {
         "url": "https://www.databricks.com/forward-deployed-engineering",
         "skip": "no strong date"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/tech-mahindra-forward-deployed-engineering-unit",
-        "day": "2026-12-08",
-        "title": "Tech Mahindra’s Forward Deployed Engineerin…",
-        "status": "axis"
       },
       {
         "url": "https://fdeinterviews.com/blog/anthropic-forward-deployed-engineer-interview-guide",
@@ -303,6 +297,11 @@
       },
       {
         "url": "https://fdeinterviews.com/blog/why-forward-deployed-engineering-answer",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
         "skip": "stale",
         "day": "2026-06-21"
       }
