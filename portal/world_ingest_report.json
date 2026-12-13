@@ -1,20 +1,20 @@
 {
-  "written_at": "2026-12-12T16:07:30Z",
-  "snapshot": "2026-12-13",
-  "since_day": "2026-11-13",
+  "written_at": "2026-12-13T17:02:13Z",
+  "snapshot": "2026-12-14",
+  "since_day": "2026-11-14",
   "increment": {
-    "scanned": 1516,
+    "scanned": 1517,
     "fde_hits": 12,
-    "already_in_db": 12,
+    "already_in_db": 13,
     "stale": 19,
-    "added_axis": 10,
+    "added_axis": 9,
     "collected": 0,
     "review": 0
   },
   "n_events": 781,
   "n_axis": 402,
   "n_review": 14,
-  "new_axis_this_run": 10,
+  "new_axis_this_run": 9,
   "by_lane_axis": {
     "company": 12,
     "deploy": 132,
@@ -65,7 +65,7 @@
         {
           "id": "fdepod",
           "status": "ok",
-          "items": 12,
+          "items": 13,
           "fde": 5,
           "added": 0,
           "already": 3,
@@ -108,7 +108,7 @@
       "boards": 11,
       "jobs": 202,
       "added": 9,
-      "fresh": 1,
+      "fresh": 0,
       "details": [
         {
           "id": "palantir-lever",
