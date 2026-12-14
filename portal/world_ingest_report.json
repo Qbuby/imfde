@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-13T17:02:13Z",
-  "snapshot": "2026-12-14",
-  "since_day": "2026-11-14",
+  "written_at": "2026-12-14T16:06:33Z",
+  "snapshot": "2026-12-15",
+  "since_day": "2026-11-15",
   "increment": {
     "scanned": 1517,
     "fde_hits": 12,
     "already_in_db": 13,
     "stale": 19,
-    "added_axis": 9,
+    "added_axis": 10,
     "collected": 0,
     "review": 0
   },
-  "n_events": 781,
-  "n_axis": 402,
+  "n_events": 782,
+  "n_axis": 403,
   "n_review": 14,
-  "new_axis_this_run": 9,
+  "new_axis_this_run": 10,
   "by_lane_axis": {
     "company": 12,
     "deploy": 132,
-    "method": 238,
+    "method": 239,
     "people": 20
   },
-  "n_links": 329,
+  "n_links": 330,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 202,
+      "jobs": 203,
       "added": 9,
-      "fresh": 0,
+      "fresh": 1,
       "details": [
         {
           "id": "palantir-lever",
@@ -123,12 +123,12 @@
         {
           "id": "databricks-greenhouse",
           "status": "axis",
-          "n": 50
+          "n": 51
         },
         {
           "id": "scale-greenhouse",
           "status": "axis",
-          "n": 12
+          "n": 13
         },
         {
           "id": "xai-greenhouse",
@@ -137,7 +137,7 @@
         {
           "id": "openai-ashby",
           "status": "axis",
-          "n": 71
+          "n": 70
         },
         {
           "id": "cohere-ashby",
