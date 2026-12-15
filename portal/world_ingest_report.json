@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-14T16:06:33Z",
-  "snapshot": "2026-12-15",
-  "since_day": "2026-11-15",
+  "written_at": "2026-12-15T16:05:36Z",
+  "snapshot": "2026-12-16",
+  "since_day": "2026-11-16",
   "increment": {
-    "scanned": 1517,
+    "scanned": 1525,
     "fde_hits": 12,
-    "already_in_db": 13,
-    "stale": 19,
-    "added_axis": 10,
+    "already_in_db": 12,
+    "stale": 11,
+    "added_axis": 16,
     "collected": 0,
-    "review": 0
+    "review": 4
   },
-  "n_events": 782,
-  "n_axis": 403,
-  "n_review": 14,
-  "new_axis_this_run": 10,
+  "n_events": 789,
+  "n_axis": 410,
+  "n_review": 18,
+  "new_axis_this_run": 16,
   "by_lane_axis": {
     "company": 12,
     "deploy": 132,
-    "method": 239,
+    "method": 246,
     "people": 20
   },
-  "n_links": 330,
+  "n_links": 333,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -47,7 +47,7 @@
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1459,
+          "items": 1467,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 203,
+      "jobs": 202,
       "added": 9,
-      "fresh": 1,
+      "fresh": 3,
       "details": [
         {
           "id": "palantir-lever",
@@ -118,12 +118,12 @@
         {
           "id": "anthropic-greenhouse",
           "status": "axis",
-          "n": 15
+          "n": 14
         },
         {
           "id": "databricks-greenhouse",
           "status": "axis",
-          "n": 51
+          "n": 49
         },
         {
           "id": "scale-greenhouse",
@@ -137,7 +137,7 @@
         {
           "id": "openai-ashby",
           "status": "axis",
-          "n": 70
+          "n": 72
         },
         {
           "id": "cohere-ashby",
@@ -257,53 +257,61 @@
   },
   "peek": {
     "indexes": 12,
-    "candidates": 26,
-    "added": 0,
-    "review": 0,
+    "candidates": 53,
+    "added": 4,
+    "review": 4,
     "details": [
       {
         "url": "https://www.databricks.com/forward-deployed-engineering",
         "skip": "no strong date"
       },
       {
-        "url": "https://fdeinterviews.com/blog/anthropic-forward-deployed-engineer-interview-guide",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/ai-assisted-coding-fde-interviews-2027",
+        "day": "2026-12-14",
+        "title": "AI-Assisted Coding Rounds in FDE Interviews…",
+        "status": "axis"
       },
       {
-        "url": "https://fdeinterviews.com/blog/fde-coding-interview-not-leetcode",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/ai-native-startup-fde-loops-cognition-cresta-sierra-glean-harvey-2027",
+        "day": "2026-12-14",
+        "title": "AI-Native Startup FDE Loops (2027): Cogniti…",
+        "status": "axis"
       },
       {
-        "url": "https://fdeinterviews.com/blog/fde-interview-prep-mistakes",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/anthropic-fde-vs-openai-fde-interview-2027",
+        "day": "2026-12-14",
+        "title": "Anthropic FDE vs. OpenAI FDE Interview: Arc…",
+        "status": "axis"
       },
       {
-        "url": "https://fdeinterviews.com/blog/fde-system-design-customer-constraints",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/swe-to-fde-interview-transition-guide-2027",
+        "day": "2026-12-14",
+        "title": "Backend & Full-Stack SWE to Forward Deploye…",
+        "status": "axis"
       },
       {
-        "url": "https://fdeinterviews.com/blog/fde-vs-software-engineer-comparison",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/data-ml-engineer-to-fde-transition-guide-2027",
+        "day": "2026-12-14",
+        "title": "Data Engineer & ML Engineer to Forward Depl…",
+        "status": "review"
       },
       {
-        "url": "https://fdeinterviews.com/blog/google-forward-deployed-engineer-interview-guide",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/databricks-fde-vs-snowflake-fde-interview-2027",
+        "day": "2026-12-14",
+        "title": "Databricks FDE vs. Snowflake Solutions Arch…",
+        "status": "review"
       },
       {
-        "url": "https://fdeinterviews.com/blog/why-forward-deployed-engineering-answer",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/computer-use-browser-agents-zero-api-legacy-erp-fde-2027",
+        "day": "2026-12-14",
+        "title": "Deploying Computer-Use and Browser Agents o…",
+        "status": "review"
       },
       {
-        "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
-        "skip": "stale",
-        "day": "2026-06-21"
+        "url": "https://fdeinterviews.com/blog/enterprise-ai-fde-loops-salesforce-microsoft-databricks-snowflake-2027",
+        "day": "2026-12-14",
+        "title": "Enterprise AI FDE Loops Compared (2027): Sa…",
+        "status": "review"
       }
     ]
   },
