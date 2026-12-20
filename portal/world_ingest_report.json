@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-19T19:21:06Z",
-  "snapshot": "2026-12-20",
-  "since_day": "2026-11-20",
+  "written_at": "2026-12-20T16:04:50Z",
+  "snapshot": "2026-12-21",
+  "since_day": "2026-11-21",
   "increment": {
     "scanned": 1539,
     "fde_hits": 12,
-    "already_in_db": 19,
-    "stale": 11,
-    "added_axis": 16,
+    "already_in_db": 20,
+    "stale": 17,
+    "added_axis": 11,
     "collected": 0,
-    "review": 2
+    "review": 0
   },
-  "n_events": 817,
-  "n_axis": 438,
+  "n_events": 819,
+  "n_axis": 440,
   "n_review": 31,
-  "new_axis_this_run": 16,
+  "new_axis_this_run": 11,
   "by_lane_axis": {
     "company": 12,
-    "deploy": 133,
+    "deploy": 135,
     "method": 273,
     "people": 20
   },
-  "n_links": 346,
+  "n_links": 348,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -108,7 +108,7 @@
       "boards": 11,
       "jobs": 203,
       "added": 9,
-      "fresh": 1,
+      "fresh": 0,
       "details": [
         {
           "id": "palantir-lever",
@@ -168,8 +168,8 @@
   },
   "cs_hubs": {
     "hubs": 13,
-    "new_links": 19,
-    "added": 1,
+    "new_links": 18,
+    "added": 2,
     "no_date": 5,
     "details": [
       {
@@ -193,8 +193,8 @@
       },
       {
         "id": "sierra-customers",
-        "new_links": 4,
-        "added": 1
+        "new_links": 3,
+        "added": 0
       },
       {
         "id": "cresta-stories",
@@ -227,7 +227,7 @@
       {
         "id": "devin-customers",
         "new_links": 6,
-        "added": 0
+        "added": 2
       },
       {
         "id": "moveworks-customers",
@@ -261,43 +261,13 @@
   },
   "peek": {
     "indexes": 12,
-    "candidates": 40,
-    "added": 5,
+    "candidates": 35,
+    "added": 0,
     "review": 0,
     "details": [
       {
         "url": "https://www.databricks.com/forward-deployed-engineering",
         "skip": "no strong date"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/managed-agent-platforms-vs-custom-harness-fde-2027",
-        "day": "2026-12-14",
-        "title": "Managed Agent Platforms vs. Custom Python H…",
-        "status": "axis"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/palantir-fdse-vs-openai-fde-interview-2027",
-        "day": "2026-12-14",
-        "title": "Palantir FDSE vs. OpenAI FDE Interview: Loo…",
-        "status": "axis"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/real-fde-role-vs-glorified-consulting-due-diligence-2027",
-        "day": "2026-12-14",
-        "title": "Real Engineering FDE vs. Glorified Consulti…",
-        "status": "axis"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/solutions-architect-to-fde-transition-guide-2027",
-        "day": "2026-12-14",
-        "title": "Solutions Architect & Solutions Engineer to…",
-        "status": "axis"
-      },
-      {
-        "url": "https://fdeinterviews.com/blog/fde-reengineering-learning-round-2027-guide",
-        "day": "2026-12-14",
-        "title": "The FDE Re-Engineering and Learning Round (…",
-        "status": "axis"
       },
       {
         "url": "https://fdeinterviews.com/blog/anthropic-forward-deployed-engineer-interview-guide",
@@ -311,6 +281,31 @@
       },
       {
         "url": "https://fdeinterviews.com/blog/fde-interview-prep-mistakes",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/fde-system-design-customer-constraints",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/fde-vs-software-engineer-comparison",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/google-forward-deployed-engineer-interview-guide",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/why-forward-deployed-engineering-answer",
+        "skip": "stale",
+        "day": "2026-06-21"
+      },
+      {
+        "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
         "skip": "stale",
         "day": "2026-06-21"
       }
