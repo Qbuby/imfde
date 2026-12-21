@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-20T16:04:50Z",
-  "snapshot": "2026-12-21",
-  "since_day": "2026-11-21",
+  "written_at": "2026-12-21T16:05:25Z",
+  "snapshot": "2026-12-22",
+  "since_day": "2026-11-22",
   "increment": {
-    "scanned": 1539,
+    "scanned": 1542,
     "fde_hits": 12,
-    "already_in_db": 20,
-    "stale": 17,
-    "added_axis": 11,
+    "already_in_db": 16,
+    "stale": 19,
+    "added_axis": 14,
     "collected": 0,
     "review": 0
   },
-  "n_events": 819,
-  "n_axis": 440,
+  "n_events": 824,
+  "n_axis": 445,
   "n_review": 31,
-  "new_axis_this_run": 11,
+  "new_axis_this_run": 14,
   "by_lane_axis": {
     "company": 12,
     "deploy": 135,
-    "method": 273,
+    "method": 278,
     "people": 20
   },
-  "n_links": 348,
+  "n_links": 353,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -47,7 +47,7 @@
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1481,
+          "items": 1484,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -106,9 +106,9 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 203,
+      "jobs": 204,
       "added": 9,
-      "fresh": 0,
+      "fresh": 5,
       "details": [
         {
           "id": "palantir-lever",
@@ -142,7 +142,7 @@
         {
           "id": "cohere-ashby",
           "status": "axis",
-          "n": 10
+          "n": 11
         },
         {
           "id": "replit-ashby",
@@ -168,8 +168,8 @@
   },
   "cs_hubs": {
     "hubs": 13,
-    "new_links": 18,
-    "added": 2,
+    "new_links": 16,
+    "added": 0,
     "no_date": 5,
     "details": [
       {
@@ -226,8 +226,8 @@
       },
       {
         "id": "devin-customers",
-        "new_links": 6,
-        "added": 2
+        "new_links": 4,
+        "added": 0
       },
       {
         "id": "moveworks-customers",
