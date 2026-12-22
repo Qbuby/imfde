@@ -1,25 +1,25 @@
 {
-  "written_at": "2026-12-21T16:05:25Z",
-  "snapshot": "2026-12-22",
-  "since_day": "2026-11-22",
+  "written_at": "2026-12-22T16:05:38Z",
+  "snapshot": "2026-12-23",
+  "since_day": "2026-11-23",
   "increment": {
-    "scanned": 1542,
-    "fde_hits": 12,
+    "scanned": 1546,
+    "fde_hits": 13,
     "already_in_db": 16,
     "stale": 19,
-    "added_axis": 14,
+    "added_axis": 10,
     "collected": 0,
     "review": 0
   },
-  "n_events": 824,
-  "n_axis": 445,
+  "n_events": 825,
+  "n_axis": 446,
   "n_review": 31,
-  "new_axis_this_run": 14,
+  "new_axis_this_run": 10,
   "by_lane_axis": {
     "company": 12,
     "deploy": 135,
     "method": 278,
-    "people": 20
+    "people": 21
   },
   "n_links": 353,
   "migrate": {
@@ -39,15 +39,15 @@
   "feeds": {
     "rss": {
       "feeds": 5,
-      "hits": 12,
-      "added": 0,
+      "hits": 13,
+      "added": 1,
       "already": 7,
       "stale": 5,
       "details": [
         {
           "id": "openai-index",
           "status": "ok",
-          "items": 1484,
+          "items": 1488,
           "fde": 7,
           "added": 0,
           "already": 4,
@@ -84,8 +84,8 @@
           "id": "latent-space",
           "status": "ok",
           "items": 20,
-          "fde": 0,
-          "added": 0,
+          "fde": 1,
+          "added": 1,
           "already": 0,
           "stale": 0
         }
@@ -108,7 +108,7 @@
       "boards": 11,
       "jobs": 204,
       "added": 9,
-      "fresh": 5,
+      "fresh": 0,
       "details": [
         {
           "id": "palantir-lever",
