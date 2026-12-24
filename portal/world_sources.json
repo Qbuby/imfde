@@ -1502,7 +1502,7 @@
     "Hiring boards as weak method signals; never explode onto the axis.",
     "Do not fetch until this catalog is accepted and CRAWL_PAUSED is lifted for the dynamics pipeline."
   ],
-  "last_ingest": "2026-12-23T16:05:28Z",
+  "last_ingest": "2026-12-24T16:04:47Z",
   "ats_fresh_policy": {
     "fresh_days": 7,
     "per_board_per_run": 2,
