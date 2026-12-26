@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026-12-26",
-  "last_ingest": "2026-12-25T16:42:39Z",
-  "since_day": "2026-12-26",
+  "snapshot": "2026-12-27",
+  "last_ingest": "2026-12-26T16:04:32Z",
+  "since_day": "2026-12-27",
   "last_delta": {
     "scanned": 1550,
     "fde_hits": 13,
