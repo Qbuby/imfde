@@ -1,20 +1,20 @@
 {
-  "written_at": "2026-12-26T16:04:32Z",
-  "snapshot": "2026-12-27",
-  "since_day": "2026-11-27",
+  "written_at": "2026-12-27T16:06:52Z",
+  "snapshot": "2026-12-28",
+  "since_day": "2026-11-28",
   "increment": {
     "scanned": 1550,
     "fde_hits": 13,
     "already_in_db": 12,
     "stale": 19,
-    "added_axis": 9,
+    "added_axis": 8,
     "collected": 0,
     "review": 0
   },
   "n_events": 828,
   "n_axis": 449,
   "n_review": 31,
-  "new_axis_this_run": 9,
+  "new_axis_this_run": 8,
   "by_lane_axis": {
     "company": 12,
     "deploy": 135,
@@ -106,8 +106,8 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 205,
-      "added": 9,
+      "jobs": 129,
+      "added": 8,
       "fresh": 0,
       "details": [
         {
@@ -123,7 +123,7 @@
         {
           "id": "databricks-greenhouse",
           "status": "axis",
-          "n": 50
+          "n": 48
         },
         {
           "id": "scale-greenhouse",
@@ -136,8 +136,7 @@
         },
         {
           "id": "openai-ashby",
-          "status": "axis",
-          "n": 74
+          "status": "IncompleteRead(5507520 bytes read, 8983099 more expected)"
         },
         {
           "id": "cohere-ashby",
