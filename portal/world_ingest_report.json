@@ -1,20 +1,20 @@
 {
-  "written_at": "2026-12-27T16:06:52Z",
-  "snapshot": "2026-12-28",
-  "since_day": "2026-11-28",
+  "written_at": "2026-12-28T16:02:53Z",
+  "snapshot": "2026-12-29",
+  "since_day": "2026-11-29",
   "increment": {
-    "scanned": 1550,
+    "scanned": 1540,
     "fde_hits": 13,
-    "already_in_db": 12,
+    "already_in_db": 11,
     "stale": 19,
-    "added_axis": 8,
+    "added_axis": 9,
     "collected": 0,
     "review": 0
   },
   "n_events": 828,
   "n_axis": 449,
   "n_review": 31,
-  "new_axis_this_run": 8,
+  "new_axis_this_run": 9,
   "by_lane_axis": {
     "company": 12,
     "deploy": 135,
@@ -55,12 +55,7 @@
         },
         {
           "id": "microsoft-blog",
-          "status": "ok",
-          "items": 10,
-          "fde": 0,
-          "added": 0,
-          "already": 0,
-          "stale": 0
+          "status": "403"
         },
         {
           "id": "fdepod",
@@ -106,8 +101,8 @@
     },
     "ats": {
       "boards": 11,
-      "jobs": 129,
-      "added": 8,
+      "jobs": 203,
+      "added": 9,
       "fresh": 0,
       "details": [
         {
@@ -136,7 +131,8 @@
         },
         {
           "id": "openai-ashby",
-          "status": "IncompleteRead(5507520 bytes read, 8983099 more expected)"
+          "status": "axis",
+          "n": 74
         },
         {
           "id": "cohere-ashby",
@@ -307,6 +303,10 @@
         "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
         "skip": "stale",
         "day": "2026-06-21"
+      },
+      {
+        "feed": "blend360-news",
+        "status": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
       }
     ]
   },
