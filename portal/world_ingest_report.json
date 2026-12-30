@@ -1,11 +1,11 @@
 {
-  "written_at": "2026-12-29T16:02:40Z",
-  "snapshot": "2026-12-30",
-  "since_day": "2026-11-30",
+  "written_at": "2026-12-30T16:04:21Z",
+  "snapshot": "2026-12-31",
+  "since_day": "2026-12-01",
   "increment": {
-    "scanned": 1540,
+    "scanned": 1550,
     "fde_hits": 13,
-    "already_in_db": 10,
+    "already_in_db": 9,
     "stale": 19,
     "added_axis": 9,
     "collected": 0,
@@ -55,7 +55,12 @@
         },
         {
           "id": "microsoft-blog",
-          "status": "403"
+          "status": "ok",
+          "items": 10,
+          "fde": 0,
+          "added": 0,
+          "already": 0,
+          "stale": 0
         },
         {
           "id": "fdepod",
@@ -303,10 +308,6 @@
         "url": "https://fdeinterviews.com/blog/break-into-fde-without-faang",
         "skip": "stale",
         "day": "2026-06-21"
-      },
-      {
-        "feed": "blend360-news",
-        "status": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
       }
     ]
   },
