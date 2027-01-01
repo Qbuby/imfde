@@ -1,15 +1,15 @@
 {
-  "snapshot": "2026-12-31",
-  "last_ingest": "2026-12-30T16:04:21Z",
-  "since_day": "2026-12-31",
+  "snapshot": "2027-01-02",
+  "last_ingest": "2027-01-01T16:02:57Z",
+  "since_day": "2027-01-02",
   "last_delta": {
     "scanned": 1550,
     "fde_hits": 13,
-    "already": 9,
+    "already": 8,
     "stale": 19,
-    "added_axis": 9,
+    "added_axis": 10,
     "collected": 0,
     "review": 0
   },
-  "new_axis_this_run": 9
+  "new_axis_this_run": 10
 }

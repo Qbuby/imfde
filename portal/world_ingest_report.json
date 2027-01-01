@@ -1,27 +1,27 @@
 {
-  "written_at": "2026-12-30T16:04:21Z",
-  "snapshot": "2026-12-31",
-  "since_day": "2026-12-01",
+  "written_at": "2027-01-01T16:02:57Z",
+  "snapshot": "2027-01-02",
+  "since_day": "2026-12-03",
   "increment": {
     "scanned": 1550,
     "fde_hits": 13,
-    "already_in_db": 9,
+    "already_in_db": 8,
     "stale": 19,
-    "added_axis": 9,
+    "added_axis": 10,
     "collected": 0,
     "review": 0
   },
-  "n_events": 828,
-  "n_axis": 449,
+  "n_events": 829,
+  "n_axis": 450,
   "n_review": 31,
-  "new_axis_this_run": 9,
+  "new_axis_this_run": 10,
   "by_lane_axis": {
     "company": 12,
     "deploy": 135,
-    "method": 281,
+    "method": 282,
     "people": 21
   },
-  "n_links": 356,
+  "n_links": 357,
   "migrate": {
     "migrated": 0,
     "axis": 0,
@@ -108,7 +108,7 @@
       "boards": 11,
       "jobs": 202,
       "added": 9,
-      "fresh": 0,
+      "fresh": 1,
       "details": [
         {
           "id": "palantir-lever",
